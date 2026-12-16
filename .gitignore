@@ -1,0 +1,7 @@
+*.npy
+*.zip
+*.pdf
+*.html
+FacialTracking_Actors_01-24/
+.conda/
+.ipynb_checkpoints/
