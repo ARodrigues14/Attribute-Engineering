@@ -2,7 +2,7 @@
 
 Loads the RAVDESS facial landmark tracking dataset and turns it into NumPy arrays. The notebooks in [`../EA_2023`](../EA_2023) use these arrays.
 
-`load_dataset.ipynb` is sample code provided by the course instructor (see the notebook header for credit).
+The loader notebook (`load_dataset.ipynb`) is sample code provided by the course instructor. It is not included here because it is not licensed for redistribution. Get it from the course materials and put it in this folder.
 
 ## Input
 
@@ -15,7 +15,7 @@ A folder named `FacialTracking_Actors_01-24/`, placed next to the notebook. It h
 
 ## Output
 
-Running the first code cell writes 4 files:
+Running the loader's first code cell writes 4 files:
 
 | File | Shape | Content |
 |---|---|---|
@@ -24,7 +24,7 @@ Running the first code cell writes 4 files:
 | `emotions.npy` | (videos,) | Emotion ID per video |
 | `frames.npy` | (videos,) | Number of frames per video |
 
-## Helper functions
+## Helper functions (in the loader notebook)
 
 - `reshapeData(...)` flattens the 3D array into 2D, `(total_frames, 136)`, and removes the NaN padding.
 - `getData(actor=None, emotion=None, type='2d' | '3d')` loads the `.npy` files. You can filter by actor and/or emotion.

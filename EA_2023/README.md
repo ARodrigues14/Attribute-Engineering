@@ -43,7 +43,7 @@ The data is not in this repository because of its size. You need these 4 files i
 - `emotions.npy`
 - `frames.npy`
 
-To create them, run [`../projeto2/load_dataset.ipynb`](../projeto2/load_dataset.ipynb) on the `FacialTracking_Actors_01-24` CSV folder, then copy the 4 `.npy` files into `Projeto/`.
+To create them, run the course-provided `load_dataset.ipynb` (see [`../projeto2`](../projeto2)) on the `FacialTracking_Actors_01-24` CSV folder, then copy the 4 `.npy` files into `Projeto/`.
 
 ## Requirements
 
